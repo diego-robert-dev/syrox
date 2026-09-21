@@ -12,6 +12,15 @@ export default function Navbar() {
 
   const toggleMenu = () => setIsOpen(!isOpen);
 
+  const handleNavClick = (href: string, event: React.MouseEvent<HTMLAnchorElement>) => {
+    setIsOpen(false);
+
+    if (pathname === href) {
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   const links = [
     { href: "/", label: "Inicio" },
     { href: "/tienda", label: "Tienda", isStore: true },
@@ -43,7 +52,7 @@ export default function Navbar() {
                 key={link.href} 
                 href={link.href}
                 className={`${styles.link} ${pathname === link.href ? styles.active : ""}`}
-                onClick={() => setIsOpen(false)}
+                onClick={(event) => handleNavClick(link.href, event)}
               >
                 {link.label}
               </Link>
