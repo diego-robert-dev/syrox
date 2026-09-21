@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.left}>
         <div className={styles.brand}>
-          SYROXPVP <span>COMPETITIVE NETWORK</span>
+          SyroxPvP <span>Network Competitiva</span>
         </div>
         <div className={styles.copyright}>
           No afiliado con Mojang Studios ni Microsoft. Todos los derechos reservados.
@@ -17,7 +17,7 @@ export default function Footer() {
         <Link href="/reglas" className={styles.link}>Reglas</Link>
         <Link href="/terminos" className={styles.link}>Términos del Servicio</Link>
         <Link href="/soporte" className={styles.link}>Soporte</Link>
-        <span>© 2024 SyroxPvP</span>
+        <span>© 2026 SyroxPvP</span>
       </div>
     </footer>
   );

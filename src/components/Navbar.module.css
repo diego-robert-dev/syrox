@@ -132,6 +132,11 @@
   transform: translateY(-2px);
   box-shadow: 0 4px 15px rgba(184, 0, 255, 0.6);
 }
+
+.storeBtn:disabled {
+  cursor: not-allowed;
+}
+
 .discordBtn {
   background: #5865F2;
   color: white;

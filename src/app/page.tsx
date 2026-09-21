@@ -161,7 +161,6 @@ export default function Home() {
               <h3 className={styles.timelineTitle}>FASE II — ATAQUES</h3>
               <p className={styles.timelineDesc}>
                 Los Nexus ya pueden ser atacados.<br />
-                <strong style={{color: "var(--accent-magenta)"}}>Fuerza I</strong>
               </p>
               <p className={styles.timelineDesc}>
                 A partir de este momento comienza una etapa mucho más agresiva y los equipos pueden intentar entrar en las bases enemigas.
@@ -174,7 +173,6 @@ export default function Home() {
               <h3 className={styles.timelineTitle}>FASE III — CENTRO</h3>
               <p className={styles.timelineDesc}>
                 El centro del mapa comienza a ser importante porque aparecen los <strong style={{color: "var(--item-color)"}}>diamantes</strong>.<br />
-                <strong style={{color: "var(--accent-magenta)"}}>Fuerza II</strong>
               </p>
               <p className={styles.timelineDesc}>
                 Esto hace que el centro se convierta en una zona muy disputada.

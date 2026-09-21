@@ -14,6 +14,7 @@ export default function Navbar() {
 
   const links = [
     { href: "/", label: "Inicio" },
+    { href: "/tienda", label: "Tienda", isStore: true },
     { href: "/estadisticas", label: "Estadísticas" },
   ];
 
@@ -22,12 +23,22 @@ export default function Navbar() {
       <nav className={styles.navbar}>
         <Link href="/" className={styles.logo}>
           <img src="/logo_syrox.png" alt="Syrox Mini Logo" className={styles.miniLogo} />
-          <span>SYROXPVP</span>
         </Link>
 
         <div className={`${styles.navMenu} ${isOpen ? styles.active : ""}`}>
           <div className={styles.links}>
-            {links.map((link) => (
+            {links.map((link) => link.isStore ? (
+              <button
+                key={link.href}
+                type="button"
+                className={styles.storeBtn}
+                disabled
+                aria-label="Tienda próximamente disponible"
+              >
+                <FaShoppingCart size={14} />
+                {link.label}
+              </button>
+            ) : (
               <Link 
                 key={link.href} 
                 href={link.href}
@@ -40,10 +51,6 @@ export default function Navbar() {
           </div>
 
           <div className={styles.actions}>
-            <Link href="/tienda" className={styles.storeBtn} onClick={() => setIsOpen(false)}>
-              <FaShoppingCart size={14} />
-              Tienda
-            </Link>
             <Link href="https://discord.gg/GUsTEzwkuH" target="_blank" rel="noopener noreferrer" className={styles.discordBtn} onClick={() => setIsOpen(false)}>
               <FaDiscord size={18} />
               Discord
