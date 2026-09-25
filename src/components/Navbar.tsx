@@ -23,7 +23,7 @@ export default function Navbar() {
 
   const links = [
     { href: "/", label: "Inicio" },
-    { href: "/tienda", label: "Tienda", isStore: true },
+    { href: "https://tienda.syroxpvp.net", label: "Tienda", isStore: true },
     { href: "/estadisticas", label: "Estadísticas" },
   ];
 
@@ -37,16 +37,16 @@ export default function Navbar() {
         <div className={`${styles.navMenu} ${isOpen ? styles.active : ""}`}>
           <div className={styles.links}>
             {links.map((link) => link.isStore ? (
-              <button
+              <Link
                 key={link.href}
-                type="button"
+                href={link.href}
                 className={styles.storeBtn}
-                disabled
-                aria-label="Tienda próximamente disponible"
+                aria-label="Visitar tienda"
+                onClick={() => setIsOpen(false)}
               >
                 <FaShoppingCart size={14} />
                 {link.label}
-              </button>
+              </Link>
             ) : (
               <Link 
                 key={link.href} 
